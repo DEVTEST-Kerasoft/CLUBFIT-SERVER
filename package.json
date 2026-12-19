@@ -1,0 +1,50 @@
+{
+  "name": "clubfit-server",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "dev": "nodemon app.js",
+    "start": "node app.js",
+    "test:fitbot": "node scripts/testFitbot.js",
+    "test:foodportion": "node scripts/testFoodPortion.js",
+    "test:exercisepr": "node scripts/testExercisePR.js",
+    "test:whatsapp": "node scripts/testWhatsapp.js",
+    "test:backup": "node scripts/testBackup.js",
+    "test:restore": "node scripts/testRestore.js",
+    "test:pricing": "node scripts/testPricingRoles.js",
+    "test:sessions": "node scripts/testSessions.js",
+    "test:devcleanup": "node scripts/testDevCleanup.js",
+    "test:names": "node scripts/testNamesAndFilters.js",
+    "normalize:names": "node scripts/normalizeNamesEmails.js",
+    "migrate:single-gym": "node scripts/migrateToSingleGym.js",
+    "dev-login:hash": "node scripts/hashDevPassword.js",
+    "seed": "node scripts/seedClubfit.js",
+    "seed:reset": "node scripts/seedClubfit.js --reset",
+    "seed:dry": "node scripts/seedClubfit.js --dry"
+  },
+  "dependencies": {
+    "@simplewebauthn/server": "^13.3.2",
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.4.0",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.3.1",
+    "express-validator": "^7.1.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.4.4",
+    "morgan": "^1.10.0",
+    "multer": "^2.2.0",
+    "node-cron": "^3.0.3",
+    "pdfkit": "^0.15.0",
+    "razorpay": "^2.9.2",
+    "resend": "^4.0.0",
+    "web-push": "^3.6.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
